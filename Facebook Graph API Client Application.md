@@ -6,11 +6,11 @@
 
 <br/>
 
-<a href="https://share.google/tZImwDnkOo7x7umir"><img height="49" src="https://img.shields.io/badge/%F0%9F%AA%90_EXPLORE_CLIENT-FF8A5B?style=for-the-badge&labelColor=22213D" alt="Explore client"/></a>
+<a href="https://share.google/x5tYqXqprfiIShfzI"><img height="49" src="https://img.shields.io/badge/%F0%9F%AA%90_EXPLORE_CLIENT-FF8A5B?style=for-the-badge&labelColor=22213D" alt="Explore client"/></a>
 &nbsp;
-<a href="https://share.google/tZImwDnkOo7x7umir"><img height="49" src="https://img.shields.io/badge/%F0%9F%A7%AC_API_WORKFLOW-A78BFA?style=for-the-badge&labelColor=22213D" alt="API workflow"/></a>
+<a href="https://share.google/x5tYqXqprfiIShfzI"><img height="49" src="https://img.shields.io/badge/%F0%9F%A7%AC_API_WORKFLOW-A78BFA?style=for-the-badge&labelColor=22213D" alt="API workflow"/></a>
 &nbsp;
-<a href="https://share.google/tZImwDnkOo7x7umir"><img height="49" src="https://img.shields.io/badge/%F0%9F%93%A1_INTEGRATION_GUIDE-FFCA80?style=for-the-badge&labelColor=22213D" alt="Integration guide"/></a>
+<a href="https://share.google/x5tYqXqprfiIShfzI"><img height="49" src="https://img.shields.io/badge/%F0%9F%93%A1_INTEGRATION_GUIDE-FFCA80?style=for-the-badge&labelColor=22213D" alt="Integration guide"/></a>
 
 <br/><br/>
 
